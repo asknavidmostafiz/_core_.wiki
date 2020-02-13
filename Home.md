@@ -1,1 +1,1 @@
-Welcome to the _core_ wiki!
+Any refers to any instance of a class, struct, or enum 
